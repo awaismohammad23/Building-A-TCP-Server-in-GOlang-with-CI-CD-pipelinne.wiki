@@ -10,7 +10,7 @@ You can write the following command in the terminal in order to start the server
 ```console
 go run main.go
 ```
-# To make multiple connections
+## To make multiple connections
 To make a connection with the server open another terminal and run the following command:
 
 ```console
@@ -19,7 +19,14 @@ telnet localhost 3000
 This will create a connection between the server and a client.
 You can add as many clients as you can using this. You can send message from the client to the server as many as you can.
 
-# To terminate the program
+## To terminate the program
 ```console
 Type (CTRL + C) in the server program to exit
 ```
+## Github Actions:
+This repo has the functionality to create the [Docker](https://www.docker.com/) image of the following GO program and it automatically pushes its image to the [docker hub](https://hub.docker.com/repository/docker/awaismohammad23/tcpconnection) repository.
+
+## DockerHub
+```console
+https://hub.docker.com/repository/docker/awaismohammad23/tcpconnection
+``` 
